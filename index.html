@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSCIT Exam 2027 - Part 5 (35 Important Questions Live Mock Test)</title>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --royal: #1e40af;
+      --royal-light: #3b82f6;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #cbd5e1;
+      --green: #15803d;
+      --green-bg: #dcfce7;
+      --red: #b91c1c;
+      --red-bg: #fee2e2;
+      --amber: #b45309;
+      --amber-bg: #fef3c7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, 'Noto Sans Devanagari', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--royal));
+      color: #fff;
+      padding: 16px 20px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .brand p {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+    }
+
+    .timer-box {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 100%;
+      margin: 20px auto;
+      padding: 0 15px;
+      flex: 1;
+    }
+
+    .start-card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      max-width: 650px;
+      margin: 30px auto;
+      border-top: 5px solid var(--royal);
+    }
+
+    .start-card h2 {
+      color: var(--navy);
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 24px 0;
+    }
+
+    .info-item {
+      background: var(--bg);
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .info-item strong {
+      display: block;
+      font-size: 1.3rem;
+      color: var(--royal);
+    }
+
+    .info-item span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .instructions {
+      text-align: left;
+      background: #f8fafc;
+      padding: 16px 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    .instructions ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .instructions li {
+      margin-bottom: 6px;
+    }
+
+    .quiz-layout {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .q-header {
+      background: #f8fafc;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .badge {
+      background: var(--royal);
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+    }
+
+    .q-body {
+      padding: 24px 20px;
+    }
+
+    .q-text {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 20px;
+      word-wrap: break-word;
+      white-space: pre-line;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: #fff;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 1rem;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.2s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--royal-light);
+      background: #eff6ff;
+    }
+
+    .opt-letter {
+      width: 30px;
+      height: 30px;
+      min-width: 30px;
+      border-radius: 50%;
+      background: var(--bg);
+      color: var(--navy);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+
+    .option-btn.correct {
+      background: var(--green-bg);
+      border-color: var(--green);
+      color: #064e3b;
+      font-weight: 600;
+    }
+
+    .option-btn.correct .opt-letter {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .option-btn.wrong {
+      background: var(--red-bg);
+      border-color: var(--red);
+      color: #7f1d1d;
+    }
+
+    .option-btn.wrong .opt-letter {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .option-btn:disabled {
+      cursor: default;
+    }
+
+    .explanation {
+      margin-top: 20px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: #eff6ff;
+      border-left: 4px solid var(--royal);
+      font-size: 0.95rem;
+      color: #1e3a8a;
+      display: none;
+    }
+
+    .explanation.show {
+      display: block;
+    }
+
+    .q-footer {
+      padding: 16px 20px;
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--royal);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy);
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: var(--navy);
+    }
+
+    .btn-secondary:hover {
+      background: #cbd5e1;
+    }
+
+    .btn-danger {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .btn-danger:hover {
+      background: #991b1b;
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .palette-header {
+      padding: 14px 16px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+      padding: 10px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .stats-bar .s-correct { color: var(--green); }
+    .stats-bar .s-wrong { color: var(--red); }
+    .stats-bar .s-left { color: var(--muted); }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      padding: 16px;
+    }
+
+    .p-btn {
+      height: 36px;
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .p-btn.active {
+      border: 2px solid var(--royal);
+      box-shadow: 0 0 0 2px rgba(30, 64, 175, 0.2);
+    }
+
+    .p-btn.p-correct {
+      background: var(--green);
+      color: #fff;
+      border-color: var(--green);
+    }
+
+    .p-btn.p-wrong {
+      background: var(--red);
+      color: #fff;
+      border-color: var(--red);
+    }
+
+    .palette-footer {
+      padding: 14px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .result-card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 32px 24px;
+      max-width: 750px;
+      margin: 20px auto;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      border-top: 5px solid var(--green);
+    }
+
+    .score-circle {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--royal), var(--navy));
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 20px auto;
+      box-shadow: 0 6px 20px rgba(30, 64, 175, 0.3);
+    }
+
+    .score-circle strong {
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .score-circle span {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      margin-top: 4px;
+    }
+
+    .res-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 24px 0;
+    }
+
+    .res-box {
+      padding: 14px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .res-box strong {
+      display: block;
+      font-size: 1.4rem;
+    }
+
+    .res-box span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: auto;
+    }
+
+    @media (max-width: 850px) {
+      .quiz-layout {
+        grid-template-columns: 1fr;
+      }
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+      .res-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>RSCIT Exam 2027 - Live Mock Test (Part 5)</h1>
+        <p>VMOU Kota | 35 Most Important Questions</p>
+      </div>
+      <div class="timer-box hidden" id="timerBox">
+        <span>⏱ समय शेष:</span>
+        <span id="timeDisplay">35:00</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    
+    <div class="start-card" id="startScreen">
+      <h2>RSCIT सटीक प्रहार - मॉक टेस्ट (भाग 5)</h2>
+      <p style="color: var(--muted);">03 जनवरी 2027 परीक्षा के लिए 35 नए महत्वपूर्ण प्रश्नों का लाइव अभ्यास सेट</p>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <strong>35</strong>
+          <span>कुल प्रश्न (MCQs)</span>
+        </div>
+        <div class="info-item">
+          <strong>35 Min</strong>
+          <span>कुल समय</span>
+        </div>
+        <div class="info-item">
+          <strong>70</strong>
+          <span>कुल अंक (2/प्रश्न)</span>
+        </div>
+      </div>
+
+      <div class="instructions">
+        <strong>परीक्षा के निर्देश:</strong>
+        <ul>
+          <li>सभी प्रश्न 4 विकल्पों वाले वस्तुनिष्ठ (MCQ) हैं।</li>
+          <li>विकल्प चुनते ही आपको <strong>सही या गलत उत्तर और उसकी व्याख्या</strong> तुरंत दिखाई जाएगी।</li>
+          <li>आपका स्कोर और प्रयास ऑटोमैटिक सेव (LocalStorage) रहते हैं।</li>
+          <li>परीक्षा समाप्त करने के लिए किसी भी समय "टेस्ट सबमिट करें" पर क्लिक कर सकते हैं।</li>
+        </ul>
+      </div>
+
+      <button class="btn btn-primary" style="font-size: 1.1rem; padding: 12px 32px;" onclick="startQuiz()">
+        🚀 मॉक टेस्ट शुरू करें
+      </button>
+    </div>
+
+    <div class="quiz-layout hidden" id="quizScreen">
+      
+      <div class="card">
+        <div class="q-header">
+          <span id="qCounter">प्रश्न 1 / 35</span>
+          <span class="badge">2 अंक</span>
+        </div>
+        
+        <div class="q-body">
+          <div class="q-text" id="qText">प्रश्न लोड हो रहा है...</div>
+          <div class="options-list" id="optionsList"></div>
+          <div class="explanation" id="expBox"></div>
+        </div>
+
+        <div class="q-footer">
+          <button class="btn btn-secondary" id="prevBtn" onclick="prevQuestion()">⬅ पिछला</button>
+          <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()">अगला ➡</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="palette-header">प्रश्न पैलेट (Question Palette)</div>
+        <div class="stats-bar">
+          <div class="s-correct">सही: <span id="statCorrect">0</span></div>
+          <div class="s-wrong">गलत: <span id="statWrong">0</span></div>
+          <div class="s-left">शेष: <span id="statLeft">35</span></div>
+        </div>
+        <div class="palette-grid" id="paletteGrid"></div>
+        <div class="palette-footer">
+          <button class="btn btn-danger" onclick="submitQuiz()">✅ टेस्ट सबमिट करें</button>
+          <button class="btn btn-secondary" onclick="resetQuiz()">🔄 रीसेट करें</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="result-card hidden" id="resultScreen">
+      <h2>📊 आपका टेस्ट परिणाम (Result Analysis)</h2>
+      <p style="color: var(--muted); margin-top: 6px;">RSCIT Exam 2027 - Part 5 (35 Important Questions)</p>
+
+      <div class="score-circle">
+        <strong id="finalPercent">0%</strong>
+        <span id="finalMarks">0 / 70 अंक</span>
+      </div>
+
+      <div class="res-grid">
+        <div class="res-box" style="background: #f8fafc;">
+          <strong>35</strong>
+          <span>कुल प्रश्न</span>
+        </div>
+        <div class="res-box" style="background: var(--green-bg); border-color: var(--green);">
+          <strong style="color: var(--green);" id="resCorrect">0</strong>
+          <span>सही उत्तर</span>
+        </div>
+        <div class="res-box" style="background: var(--red-bg); border-color: var(--red);">
+          <strong style="color: var(--red);" id="resWrong">0</strong>
+          <span>गलत उत्तर</span>
+        </div>
+        <div class="res-box" style="background: var(--amber-bg); border-color: var(--amber);">
+          <strong style="color: var(--amber);" id="resSkipped">0</strong>
+          <span>छोड़े गए</span>
+        </div>
+      </div>
+
+      <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+        <button class="btn btn-primary" onclick="reviewTest()">📝 उत्तर चेक करें</button>
+        <button class="btn btn-secondary" onclick="resetQuiz()">🔄 फिर से टेस्ट दें</button>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    RSCIT Live Practice Portal | Part 5 | Mobile & Desktop Friendly
+  </footer>
+
+  <script>
+    const questions = [
+      {
+        q: "अगर कोई कंप्यूटर चालू है लेकिन सिस्टम रिसेट या इनपुट पर प्रतिक्रिया नहीं देता है, तो आमतौर पर यह क्या कहा जाता है?",
+        options: ["हैंग (Hang) हो गया", "डेड हो गया", "इनसेंसिटिव हो गया", "उपरोक्त में से कोई नहीं"],
+        ans: 0,
+        exp: "ट्रांसक्रिप्ट के अनुसार जब कंप्यूटर चालू होने पर भी कोई प्रतिक्रिया न दे, तो उसे 'हैंग हो गया' कहा जाता है।"
+      },
+      {
+        q: "MS Word 2010 में आपके द्वारा की गई पिछली क्रिया को वापस पाने (रिवर्ट/Undo करने) के लिए कौन सा कीबोर्ड संयोजन प्रयुक्त होगा?",
+        options: ["Ctrl + Y", "Ctrl + Z", "Ctrl + X", "Ctrl + C"],
+        ans: 1,
+        exp: "पिछली क्रिया को वापस पाने (Undo) के लिए Ctrl + Z शॉर्टकट कुंजी का उपयोग किया जाता है।"
+      },
+      {
+        q: "PowerPoint का वह दृश्य (View) जो केवल पाठ (Text) प्रदर्शित करता है (कलर, डिज़ाइन, बैकग्राउंड नहीं), क्या कहलाता है?",
+        options: ["Slide Sorter View", "Outline View (आउटलाइन व्यू)", "Reading View", "Notes Page View"],
+        ans: 1,
+        exp: "ट्रांसक्रिप्ट के अनुसार Outline View में केवल टेक्स्ट ही दिखाई देता है, बैकग्राउंड व डिज़ाइन नहीं।"
+      },
+      {
+        q: "यदि MS Excel में किसी सेल की सामग्री बड़ी हो और कई लाइनों/सेल्स के भीतर सभी सामग्री को दृश्यमान बनाना हो, तो ट्रांसक्रिप्ट के अनुसार किसका प्रयोग करते हैं?",
+        options: ["Merge Cell (मर्ज सेल)", "Delete Cell", "Hide Row", "Sort Data"],
+        ans: 0,
+        exp: "ट्रांसक्रिप्ट में इस प्रश्न के लिए 'मर्ज सेल (Merge Cell)' को सही उत्तर बताया गया है।"
+      },
+      {
+        q: "Excel का कौन सा फीचर विशिष्ट नियमों के आधार पर (जैसे 100 से बड़ी संख्याओं को लाल रंग में हाईलाइट करना) सेल की दिखावट बदलने की अनुमति देता है?",
+        options: ["AutoFill", "Conditional Formatting", "Data Validation", "Sparklines"],
+        ans: 1,
+        exp: "कंडीशन (शर्त) के आधार पर फ़ॉन्ट या बैकग्राउंड कलर बदलने की सुविधा Conditional Formatting कहलाती है।"
+      },
+      {
+        q: "Microsoft Excel में नई वर्कशीट डालने के लिए कौन सी शॉर्टकट कुंजी काम में लेते हैं?",
+        options: ["Shift + F11", "Ctrl + F1", "Alt + F4", "Ctrl + P"],
+        ans: 0,
+        exp: "ट्रांसक्रिप्ट के अनुसार नई वर्कशीट के लिए Shift + F11 (ट्रांसक्रिप्ट में बोलने में Shift+F1/F11 कहा गया है) और नए चार्ट के लिए F11 कुंजी होती है।"
+      },
+      {
+        q: "कौन सा सुरक्षा टूल दुर्भावनापूर्ण सॉफ्टवेयर को नेटवर्क या इंटरनेट के माध्यम से आपके कंप्यूटर तक पहुँचने से रोकने में मदद करता है?",
+        options: ["फ़ायरवॉल (Firewall)", "नोटपैड", "कैलकुलेटर", "मीडिया प्लेयर"],
+        ans: 0,
+        exp: "फ़ायरवॉल अनधिकृत एक्सेस और दुर्भावनापूर्ण सॉफ्टवेयर को कंप्यूटर में घुसने से रोकता है।"
+      },
+      {
+        q: "URL का पूरा नाम क्या होता है?",
+        options: [
+          "Uniform Resource Locator",
+          "Universal Record Link",
+          "Unified Resource Line",
+          "User Remote Location"
+        ],
+        ans: 0,
+        exp: "किसी वेबसाइट का पता URL कहलाता है, जिसका पूरा नाम Uniform Resource Locator है।"
+      },
+      {
+        q: "ऑनलाइन भुगतान करते समय कार्ड के पीछे लिखा 3 अंकों का CVV नंबर मांगा जाता है। CVV का पूरा नाम क्या है?",
+        options: [
+          "Card Verification Value",
+          "Customer Validation Value",
+          "Card Visual Version",
+          "Central Verification Value"
+        ],
+        ans: 0,
+        exp: "CVV का पूरा नाम Card Verification Value होता है।"
+      },
+      {
+        q: "Windows 10 में स्क्रीन के मुख्य बैकग्राउंड (पहली स्क्रीन) को क्या कहते हैं?",
+        options: ["टास्कबार", "स्टार्ट मेनू", "डेस्कटॉप (Desktop)", "कंट्रोल पैनल"],
+        ans: 2,
+        exp: "Windows 10 की पहली मुख्य स्क्रीन डेस्कटॉप (Desktop) कहलाती है।"
+      },
+      {
+        q: "दूसरे शहर में रहने वाले परिवार के सदस्य के साथ फोटो का एक बड़ा संग्रह साझा करने के लिए सबसे व्यावहारिक तरीका कौन सा है?",
+        options: [
+          "प्रत्येक फोटो का प्रिंट भेजना",
+          "फोटो को Google Drive या Dropbox जैसी क्लाउड स्टोरेज सेवा पर अपलोड कर लिंक शेयर करना",
+          "केवल SMS द्वारा भेजना",
+          "पेन ड्राइव में रखकर बंद कर देना"
+        ],
+        ans: 1,
+        exp: "बड़ी संख्या में फोटो शेयर करने के लिए उन्हें Google Drive या Dropbox जैसी क्लाउड स्टोरेज पर अपलोड करके लिंक साझा करना सबसे अच्छा तरीका है।"
+      },
+      {
+        q: "MS Excel 2010 में सेल एड्रेस का सही उदाहरण कौन सा है?",
+        options: ["1445AZ", "AZ1445", "A14B", "123A"],
+        ans: 1,
+        exp: "सेल एड्रेस में पहले कॉलम का नाम (अल्फाबेट) और फिर रो का नंबर आता है, इसलिए AZ1445 सही उदाहरण है।"
+      },
+      {
+        q: "दस्तावेज़ में हेडर (Header) क्षेत्र किस मार्जिन में स्थित होता है?",
+        options: ["टॉप मार्जिन (Top Margin)", "बॉटम मार्जिन", "लेफ्ट मार्जिन", "राइट मार्जिन"],
+        ans: 0,
+        exp: "हेडर दस्तावेज़ के सबसे ऊपर वाले यानी टॉप मार्जिन (Top Margin) में होता है।"
+      },
+      {
+        q: "Windows में Control Panel या Settings ऐप का मुख्य उपयोग किस लिए किया जाता है?",
+        options: [
+          "केवल गेम खेलने के लिए",
+          "सिस्टम सेटिंग्स बदलने, हार्डवेयर प्रबंधित करने और प्रोग्राम्स को अनइंस्टॉल करने के लिए",
+          "केवल ईमेल भेजने के लिए",
+          "केवल फोटो एडिट करने के लिए"
+        ],
+        ans: 1,
+        exp: "सिस्टम सेटिंग्स, डेट/टाइम, हार्डवेयर प्रबंधन और सॉफ्टवेयर अनइंस्टॉल करने के लिए Control Panel/Settings का उपयोग होता है।"
+      },
+      {
+        q: "रेलवे टिकट पर 10 अंकों के PNR का पूरा नाम क्या होता है?",
+        options: [
+          "Passenger Name Record",
+          "Public Network Register",
+          "Personal Number Route",
+          "Primary Navigation Record"
+        ],
+        ans: 0,
+        exp: "PNR का पूरा नाम Passenger Name Record (यात्री के नाम का रिकॉर्ड) होता है और इसमें 10 अंक होते हैं।"
+      },
+      {
+        q: "MS Word 2010 में गटर (Gutter) मार्जिन किससे संबंधित है?",
+        options: [
+          "टेक्स्ट का रंग बदलने से",
+          "बाइंडिंग या स्टेपलिंग के लिए पेज पर छोड़ी जाने वाली अतिरिक्त जगह से",
+          "फ़ॉन्ट साइज से",
+          "पेज नंबर हटाने से"
+        ],
+        ans: 1,
+        exp: "पेजों की बाइंडिंग या स्टेपलर करने के लिए लेफ्ट या टॉप में जो अतिरिक्त जगह छोड़ी जाती है, उसे गटर मार्जिन कहते हैं।"
+      },
+      {
+        q: "कॉम्पैक्ट डिस्क रिकॉर्डेबल (CD-R) किस प्रकार की डिस्क है?",
+        options: [
+          "केवल एक बार मिटाई जाने वाली",
+          "WORM (Write Once Read Many)",
+          "सेमीकंडक्टर डिस्क",
+          "अस्थायी मेमोरी"
+        ],
+        ans: 1,
+        exp: "CD-R एक WORM (Write Once Read Many) डिस्क है, जिसमें एक बार डेटा लिखकर बार-बार पढ़ा जा सकता है।"
+      },
+      {
+        q: "इंटरनेट पर जानकारी खोजने के लिए सबसे अधिक उपयोग किया जाने वाला टूल कौन सा है?",
+        options: ["ईमेल", "सोशल मीडिया", "सर्च इंजन (Search Engine)", "ऑनलाइन शॉपिंग"],
+        ans: 2,
+        exp: "इंटरनेट पर जानकारी खोजने के लिए सर्च इंजन (जैसे Google, Yahoo, Bing) का उपयोग किया जाता है।"
+      },
+      {
+        q: "निम्न में से किसका उपयोग शिक्षकों द्वारा स्मार्ट कक्षाओं (Smart Classes) में नहीं किया जाता है?",
+        options: ["इंटरैक्टिव वीडियो", "एनिमेशन", "सिमुलेटेड कंटेंट", "ईमेल स्पैम (Email Spam)"],
+        ans: 3,
+        exp: "ईमेल स्पैम का स्मार्ट कक्षाओं में कोई उपयोग नहीं होता।"
+      },
+      {
+        q: "कंप्यूटर के कैबिनेट के अंदर मौजूद मुख्य प्रिंटेड सर्किट बोर्ड जो CPU, मेमोरी और अन्य उपकरणों को जोड़ता है, क्या कहलाता है?",
+        options: ["मदरबोर्ड (Motherboard)", "साउंड कार्ड", "कीबोर्ड", "मॉडेम"],
+        ans: 0,
+        exp: "CPU, RAM, ROM और अन्य सभी उपकरण मदरबोर्ड (Motherboard) पर आपस में जुड़े होते हैं।"
+      },
+      {
+        q: "भामाशाह के संदर्भ में DBT का पूरा नाम क्या है?",
+        options: [
+          "Direct Benefit Transfer",
+          "Digital Bank Transaction",
+          "Data Backup Tool",
+          "Direct Balance Tracking"
+        ],
+        ans: 0,
+        exp: "DBT का पूरा नाम Direct Benefit Transfer है, जिसके द्वारा सरकारी लाभ सीधे खाते में ट्रांसफर होता है।"
+      },
+      {
+        q: "कंप्यूटर के डेटा प्रोसेसिंग की गति (Speed) को किसमें मापा जाता है?",
+        options: ["बाइट्स (Bytes)", "हर्ट्ज़ (Hertz)", "मीटर", "सेकंड"],
+        ans: 1,
+        exp: "ट्रांसक्रिप्ट के अनुसार कंप्यूटर के डेटा प्रोसेसिंग की गति को हर्ट्ज़ (Hertz) में मापा जाता है।"
+      },
+      {
+        q: "MS Excel 2019 में टेबल इंसर्ट करने के लिए कौन सा टैब उपयोग में लिया जाता है?",
+        options: ["Home टैब", "Insert टैब", "Data टैब", "View टैब"],
+        ans: 1,
+        exp: "टेबल, शेप, पिक्चर, हेडर/फ़ुटर या सिंबल डालने के लिए Insert टैब का उपयोग होता है।"
+      },
+      {
+        q: "प्रेजेंटेशन (Presentation) किनका एक संग्रह है?",
+        options: ["स्लाइड्स (Slides) का", "पैराग्राफ का", "टेबल्स का", "फ़ोल्डर्स का"],
+        ans: 0,
+        exp: "बहुत सारी स्लाइड्स मिलकर एक प्रेजेंटेशन बनाती हैं।"
+      },
+      {
+        q: "कंप्यूटर में डेटाबेस मैनेजमेंट सिस्टम (DBMS) का मुख्य काम क्या होता है?",
+        options: [
+          "डेटा को स्टोर करना और मैनेज करना",
+          "केवल गाने चलाना",
+          "स्क्रीन की चमक बदलना",
+          "इंटरनेट बंद करना"
+        ],
+        ans: 0,
+        exp: "DBMS का मुख्य कार्य डेटा को व्यवस्थित रूप से स्टोर और मैनेज करना होता है।"
+      },
+      {
+        q: "दस्तावेज़ में मुख्य पाठ के पीछे धुंधली, अर्ध-पारदर्शी छवि या टेक्स्ट (जैसे कंपनी का लोगो या 'Confidential') रखने के लिए किसका उपयोग करते हैं?",
+        options: ["बॉर्डर", "वॉटरमार्क (Watermark)", "कमेंट", "फ़ुटनोट"],
+        ans: 1,
+        exp: "पेज के बैकग्राउंड में हल्की छवि या टेक्स्ट लगाने की सुविधा वॉटरमार्क (Watermark) कहलाती है।"
+      },
+      {
+        q: "Windows 10 में बिल्ट-इन रियल-टाइम एंटीवायरस का क्या नाम है?",
+        options: ["Avast", "Quick Heal", "Windows Defender", "Norton"],
+        ans: 2,
+        exp: "Windows 10 के साथ पहले से मिलने वाले एंटीवायरस का नाम Windows Defender है।"
+      },
+      {
+        q: "इंटरनेट कैफे या सार्वजनिक कंप्यूटर पर ईमेल/बैंकिंग का काम खत्म करने के बाद क्या ज़रूरी कदम उठाना चाहिए?",
+        options: [
+          "सिर्फ़ ब्राउज़र बंद कर देना",
+          "कंप्यूटर तुरंत बंद कर देना",
+          "सभी खातों से लॉग आउट करना तथा ब्राउज़िंग हिस्ट्री और कुकीज़ साफ़ करना",
+          "अगले उपयोगकर्ता के लिए खुला छोड़ देना"
+        ],
+        ans: 2,
+        exp: "सार्वजनिक कंप्यूटर पर काम के बाद लॉग आउट करना तथा हिस्ट्री व कुकीज़ साफ़ करना सबसे सुरक्षित कदम है।"
+      },
+      {
+        q: "कौन मूल और असंशोधित दस्तावेज़ का प्रमाण प्रदान करने के लिए एन्क्रिप्शन तकनीकों का उपयोग करता है?",
+        options: ["डिजिटल सिग्नेचर (Digital Signature)", "साधारण पेंसिल", "रबर स्टैम्प", "स्कैनर"],
+        ans: 0,
+        exp: "मूल निवास व जाति प्रमाण पत्र जैसे दस्तावेज़ों पर डिजिटल सिग्नेचर यह प्रमाणित करता है कि दस्तावेज़ ओरिजिनल और वेरीफ़ाइड है।"
+      },
+      {
+        q: "आपके फोन पर कौन सी सेवा Google Maps में आपकी लोकेशन पता लगाने और नेविगेट करने के लिए उपयोग होती है?",
+        options: ["GPS (Global Positioning System)", "USB", "LAN", "OCR"],
+        ans: 0,
+        exp: "मैप पर आपकी पोजीशन और रास्ता ट्रैक करने के लिए GPS (Global Positioning System) काम करता है।"
+      },
+      {
+        q: "Cut, Copy और Paste की शॉर्टकट कुंजियाँ क्रमशः कौन सी हैं?",
+        options: [
+          "Ctrl + X, Ctrl + C, Ctrl + V",
+          "Ctrl + C, Ctrl + X, Ctrl + V",
+          "Ctrl + V, Ctrl + C, Ctrl + X",
+          "Ctrl + X, Ctrl + V, Ctrl + C"
+        ],
+        ans: 0,
+        exp: "सही क्रम है: Cut = Ctrl + X, Copy = Ctrl + C, और Paste = Ctrl + V।"
+      },
+      {
+        q: "बैंकिंग उद्योग द्वारा बड़ी मात्रा में चेकों की जांच और हैंडलिंग के लिए किसका प्रयोग किया जाता है?",
+        options: [
+          "MICR (Magnetic Ink Character Recognition)",
+          "OMR",
+          "OCR",
+          "Barcode Reader"
+        ],
+        ans: 0,
+        exp: "बैंकों में चेक पर चुंबकीय स्याही से लिखे अक्षरों को पढ़ने के लिए MICR का उपयोग होता है।"
+      },
+      {
+        q: "कंप्यूटर की हार्ड ड्राइव से फ़ाइलों, संगीत या वीडियो को खाली CD या DVD पर कॉपी करने की प्रक्रिया को क्या कहते हैं?",
+        options: ["बर्निंग (Burning)", "प्रिंटिंग", "स्कैनिंग", "फ़ॉर्मेटिंग"],
+        ans: 0,
+        exp: "हार्ड डिस्क से CD/DVD में डेटा कॉपी करने की प्रक्रिया को बर्निंग (Burning) कहा जाता है।"
+      },
+      {
+        q: "SSO आईडी मुख्यतः किससे संबंधित है?",
+        options: ["Facebook", "ई-मित्र (e-Mitra)", "Gmail", "IRCTC"],
+        ans: 1,
+        exp: "ट्रांसक्रिप्ट के अनुसार SSO आईडी ई-मित्र (e-Mitra) से संबंधित है।"
+      },
+      {
+        q: "MS Word में Web Layout व्यू का तात्पर्य क्या है?",
+        options: [
+          "डॉक्यूमेंट को वेब पेज के रूप में देखने के लिए",
+          "डॉक्यूमेंट को प्रिंट करने के लिए",
+          "डॉक्यूमेंट को डिलीट करने के लिए",
+          "पासवर्ड लगाने के लिए"
+        ],
+        ans: 0,
+        exp: "वेबसाइट पर हमारा डॉक्यूमेंट कैसा दिखेगा, यह देखने के लिए Web Layout व्यू का उपयोग किया जाता है।"
+      }
+    ];
+
+    let currentIdx = 0;
+    let userAnswers = JSON.parse(localStorage.getItem('rscit_part5_answers')) || {};
+    let timerInterval;
+    let timeLeft = 35 * 60;
+    const optLabels = ['A', 'B', 'C', 'D'];
+
+    function startQuiz() {
+      document.getElementById('startScreen').classList.add('hidden');
+      document.getElementById('quizScreen').classList.remove('hidden');
+      document.getElementById('resultScreen').classList.add('hidden');
+      document.getElementById('timerBox').classList.remove('hidden');
+
+      buildPalette();
+      renderQuestion();
+      startTimer();
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        if (timeLeft <= 0) {
+          clearInterval(timerInterval);
+          submitQuiz();
+          return;
+        }
+        timeLeft--;
+        const mins = String(Math.floor(timeLeft / 60)).padStart(2, '0');
+        const secs = String(timeLeft % 60).padStart(2, '0');
+        document.getElementById('timeDisplay').textContent = `${mins}:${secs}`;
+      }, 1000);
+    }
+
+    function buildPalette() {
+      const grid = document.getElementById('paletteGrid');
+      grid.innerHTML = '';
+      questions.forEach((_, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'p-btn';
+        btn.textContent = idx + 1;
+        btn.id = `pbtn-${idx}`;
+        btn.onclick = () => {
+          currentIdx = idx;
+          renderQuestion();
+        };
+        grid.appendChild(btn);
+      });
+      updateStats();
+    }
+
+    function renderQuestion() {
+      const qObj = questions[currentIdx];
+      document.getElementById('qCounter').textContent = `प्रश्न ${currentIdx + 1} / ${questions.length}`;
+      document.getElementById('qText').textContent = qObj.q;
+
+      const list = document.getElementById('optionsList');
+      list.innerHTML = '';
+
+      const savedAns = userAnswers[currentIdx];
+      const isAnswered = savedAns !== undefined;
+
+      qObj.options.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'option-btn';
+        btn.innerHTML = `<span class="opt-letter">${optLabels[i]}</span><span>${optText}</span>`;
+
+        if (isAnswered) {
+          btn.disabled = true;
+          if (i === qObj.ans) {
+            btn.classList.add('correct');
+          } else if (i === savedAns && savedAns !== qObj.ans) {
+            btn.classList.add('wrong');
+          }
+        } else {
+          btn.onclick = () => selectAnswer(i);
+        }
+        list.appendChild(btn);
+      });
+
+      const expBox = document.getElementById('expBox');
+      if (isAnswered) {
+        expBox.innerHTML = `<strong>व्याख्या:</strong> ${qObj.exp}`;
+        expBox.classList.add('show');
+      } else {
+        expBox.classList.remove('show');
+      }
+
+      document.getElementById('prevBtn').disabled = currentIdx === 0;
+      document.getElementById('nextBtn').textContent = (currentIdx === questions.length - 1) ? 'सबमिट करें ✅' : 'अगला ➡';
+
+      updatePaletteHighlight();
+    }
+
+    function selectAnswer(optIndex) {
+      userAnswers[currentIdx] = optIndex;
+      localStorage.setItem('rscit_part5_answers', JSON.stringify(userAnswers));
+      renderQuestion();
+      updateStats();
+    }
+
+    function updatePaletteHighlight() {
+      questions.forEach((qObj, idx) => {
+        const btn = document.getElementById(`pbtn-${idx}`);
+        if (!btn) return;
+        btn.className = 'p-btn';
+        if (idx === currentIdx) btn.classList.add('active');
+        if (userAnswers[idx] !== undefined) {
+          if (userAnswers[idx] === qObj.ans) {
+            btn.classList.add('p-correct');
+          } else {
+            btn.classList.add('p-wrong');
+          }
+        }
+      });
+    }
+
+    function updateStats() {
+      let correct = 0;
+      let wrong = 0;
+      questions.forEach((qObj, idx) => {
+        if (userAnswers[idx] !== undefined) {
+          if (userAnswers[idx] === qObj.ans) correct++;
+          else wrong++;
+        }
+      });
+      document.getElementById('statCorrect').textContent = correct;
+      document.getElementById('statWrong').textContent = wrong;
+      document.getElementById('statLeft').textContent = questions.length - (correct + wrong);
+    }
+
+    function prevQuestion() {
+      if (currentIdx > 0) {
+        currentIdx--;
+        renderQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIdx < questions.length - 1) {
+        currentIdx++;
+        renderQuestion();
+      } else {
+        submitQuiz();
+      }
+    }
+
+    function submitQuiz() {
+      clearInterval(timerInterval);
+      let correct = 0;
+      let wrong = 0;
+      questions.forEach((qObj, idx) => {
+        if (userAnswers[idx] !== undefined) {
+          if (userAnswers[idx] === qObj.ans) correct++;
+          else wrong++;
+        }
+      });
+      const skipped = questions.length - (correct + wrong);
+      const marks = correct * 2;
+      const percent = Math.round((correct / questions.length) * 100);
+
+      document.getElementById('resCorrect').textContent = correct;
+      document.getElementById('resWrong').textContent = wrong;
+      document.getElementById('resSkipped').textContent = skipped;
+      document.getElementById('finalMarks').textContent = `${marks} / ${questions.length * 2} अंक`;
+      document.getElementById('finalPercent').textContent = `${percent}%`;
+
+      document.getElementById('quizScreen').classList.add('hidden');
+      document.getElementById('timerBox').classList.add('hidden');
+      document.getElementById('resultScreen').classList.remove('hidden');
+    }
+
+    function reviewTest() {
+      document.getElementById('resultScreen').classList.add('hidden');
+      document.getElementById('quizScreen').classList.remove('hidden');
+      currentIdx = 0;
+      renderQuestion();
+    }
+
+    function resetQuiz() {
+      if (confirm('क्या आप सच में पूरा टेस्ट रीसेट करना चाहते हैं?')) {
+        userAnswers = {};
+        localStorage.removeItem('rscit_part5_answers');
+        currentIdx = 0;
+        timeLeft = 35 * 60;
+        startQuiz();
+      }
+    }
+  </script>
+</body>
+</html>
